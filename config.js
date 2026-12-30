@@ -8,7 +8,7 @@
 // Kelola deployment > ikon pensil > Versi: "Versi baru" > Terapkan.
 // JANGAN memakai "Deployment baru", karena URL-nya akan berubah.
 window.K3_CONFIG = {
-  EXEC_URL: 'TEMPEL_URL_EXEC_DI_SINI',
+  EXEC_URL: 'https://script.google.com/macros/s/AKfycbx9Fe-ZHZ-9RYXUCuglMMRRbKwMIFq09R8n7FVPWwpw4JArvDtXlfgUyfQ9rcN__vfMAA/exec',
 
   // Batas waktu (ms) sebelum tombol "Coba lagi" / "Buka di browser" ditawarkan
   LOAD_TIMEOUT_MS: 25000
